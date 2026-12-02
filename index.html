@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mockup Quản trị v2 — ITSM Ricons</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body{font-family:Inter,system-ui,sans-serif;background:#34609f;color:#fff;min-height:100vh}
+  .bg{position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 50% at 85% 10%,rgba(214,170,200,.35),transparent 60%),linear-gradient(160deg,#3f78bd,#2c4d8f)}
+  .glass{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+  .lv{display:inline-flex;align-items:center;justify-content:center;height:28px;min-width:76px;border-radius:999px;font-size:12px;font-weight:600}
+  .l0{background:rgba(255,255,255,.08);color:rgba(255,255,255,.45)}
+  .l1{background:rgba(125,211,252,.22);color:#e0f2fe}
+  .l2{background:rgba(251,191,36,.25);color:#fef3c7}
+  .l3{background:rgba(167,139,250,.45);color:#fff}
+  .seg button{flex:1;height:36px;font-size:13px;font-weight:600;color:rgba(255,255,255,.75)}
+  .seg button.on{background:#fff;color:#0f172a;border-radius:10px;box-shadow:0 4px 12px rgba(15,23,42,.2)}
+  .inp{height:42px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);padding:0 12px;width:100%;color:#fff}
+  .inp::placeholder{color:rgba(255,255,255,.55)}
+  .chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 10px;border-radius:999px;background:rgba(255,255,255,.16);font-size:13px}
+  .av{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:999px;background:#fff;color:#2c4d8f;font-size:11px;font-weight:700;border:2px solid #3c6aac}
+  .btn{height:42px;padding:0 16px;border-radius:12px;background:#fff;color:#0f172a;font-weight:600;box-shadow:0 6px 16px rgba(15,23,42,.18)}
+  .btn2{height:38px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,.3);font-weight:600;font-size:14px}
+  .row:hover{background:rgba(255,255,255,.08)}
+  .drawer{position:fixed;top:0;right:0;height:100vh;width:460px;transform:translateX(100%);transition:.25s;z-index:30;background:linear-gradient(170deg,#4a80c4,#33599a);border-left:1px solid rgba(255,255,255,.25);box-shadow:-20px 0 40px rgba(15,23,42,.3)}
+  .drawer.open{transform:none}
+  .tag{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.6);font-weight:600}
+  .note{background:#fde68a;color:#78350f;border-radius:10px;padding:6px 10px;font-size:12px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+
+<div class="sticky top-0 z-20 flex items-center gap-2 px-6 py-3 glass" style="border-radius:0">
+  <span class="font-bold mr-3">MOCKUP Quản trị v2</span>
+  <button class="btn2 sw" data-s="nhom">1 · Nhóm</button>
+  <button class="btn2 sw" data-s="donvi">2 · Đơn vị</button>
+  <button class="btn2 sw" data-s="user">3 · Chi tiết người dùng</button>
+  <span class="ml-auto text-sm text-white/70">Bấm vào dòng / nút "Sửa" để mở khung chỉnh bên phải</span>
+</div>
+
+<div class="mx-auto flex max-w-[1440px] gap-5 p-5">
+  <aside class="w-60 shrink-0">
+    <div class="glass sticky top-20 rounded-[20px] p-4">
+      <div class="px-2 pb-4">
+        <svg viewBox="0 0 960 222" class="h-12 w-auto" role="img" aria-label="Ricons">
+          <path fill="#E3302F" d="M0 0H50V217H0V197C18 197 27 195 27 185V32C27 22 18 20 0 20Z"/>
+          <path fill="#E3302F" d="M57 0H125C170 0 188 28 188 60C188 92 170 112 146 118L190 182C197 191 205 196 218 196V217H158L90 121V101H104C124 101 135 88 135 60C135 34 123 21 104 21H79V185C79 195 86 197 106 197V217H57Z"/>
+          <circle cx="268" cy="30" r="30" fill="#E3302F"/>
+          <rect x="248" y="73" width="40" height="144" fill="#FFFFFF"/>
+          <text x="310" y="217" fill="#FFFFFF" font-family="Roboto, Arial, sans-serif" font-weight="900" font-size="270" textLength="604" lengthAdjust="spacingAndGlyphs">cons</text>
+          <circle cx="930" cy="30" r="24" fill="none" stroke="#E3302F" stroke-width="5"/>
+          <text x="930" y="44" fill="#E3302F" font-family="Arial, sans-serif" font-weight="700" font-size="38" text-anchor="middle">R</text>
+        </svg>
+      </div>
+      <div class="mb-3 flex items-center gap-3 px-2"><span class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-violet-400 to-violet-700">🛡</span><b>Quản trị</b></div>
+      <nav class="flex flex-col gap-1.5 text-sm">
+        <a class="nav rounded-xl px-3 py-2.5" data-s="nhom">Nhóm quyền</a>
+        <a class="nav rounded-xl px-3 py-2.5" data-s="user">Người dùng</a>
+        <a class="nav rounded-xl px-3 py-2.5" data-s="donvi">Đơn vị</a>
+        <a class="rounded-xl px-3 py-2.5 text-white/75">Nhật ký</a>
+      </nav>
+    </div>
+  </aside>
+
+  <main class="min-w-0 flex-1">
+
+  <!-- 1. NHÓM -->
+  <section id="nhom" class="screen">
+    <div class="mb-5 flex items-end justify-between">
+      <div><p class="text-sm text-white/70">Quản trị / Nhóm quyền</p><h1 class="text-3xl font-semibold">Nhóm quyền</h1></div>
+      <button class="btn" onclick="openD('dGroupNew')">+ Tạo nhóm</button>
+    </div>
+    <div class="glass overflow-hidden rounded-2xl">
+      <table class="w-full text-sm">
+        <thead><tr class="text-left">
+          <th class="px-5 py-3 tag">Nhóm</th><th class="tag">Ticket</th><th class="tag">Tài sản</th><th class="tag">Linh kiện</th><th class="tag">Biên bản</th><th class="tag">Thành viên</th><th></th></tr></thead>
+        <tbody class="divide-y divide-white/10">
+          <tr class="row cursor-pointer" onclick="openD('dGroup')">
+            <td class="px-5 py-4"><b class="text-base">Trưởng IT</b><div class="text-white/65">Trưởng nhóm IT</div></td>
+            <td><span class="lv l3">Quản lý</span></td><td><span class="lv l3">Quản lý</span></td><td><span class="lv l3">Quản lý</span></td><td><span class="lv l2">Xử lý</span></td>
+            <td><div class="flex -space-x-2"><span class="av">TT</span><span class="av">QT</span></div></td>
+            <td class="pr-5 text-right text-white/60">›</td></tr>
+          <tr class="row cursor-pointer" onclick="openD('dGroup')">
+            <td class="px-5 py-4"><b class="text-base">IT hỗ trợ</b><div class="text-white/65">Kỹ thuật viên</div></td>
+            <td><span class="lv l2">Xử lý</span></td><td><span class="lv l2">Xử lý</span></td><td><span class="lv l2">Xử lý</span></td><td><span class="lv l2">Xử lý</span></td>
+            <td><div class="flex -space-x-2"><span class="av">KT</span></div></td>
+            <td class="pr-5 text-right text-white/60">›</td></tr>
+          <tr class="row cursor-pointer" onclick="openD('dGroup')">
+            <td class="px-5 py-4"><b class="text-base">Kho</b><div class="text-white/65">Thủ kho linh kiện</div></td>
+            <td><span class="lv l0">—</span></td><td><span class="lv l1">Xem</span></td><td><span class="lv l3">Quản lý</span></td><td><span class="lv l0">—</span></td>
+            <td><span class="text-white/50">Chưa có</span></td>
+            <td class="pr-5 text-right text-white/60">›</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="mt-3 flex gap-4 text-xs text-white/70">
+      <span><span class="lv l0" style="min-width:40px;height:20px">—</span> Không</span>
+      <span><span class="lv l1" style="min-width:40px;height:20px">Xem</span> chỉ đọc</span>
+      <span><span class="lv l2" style="min-width:40px;height:20px">Xử lý</span> làm việc hằng ngày</span>
+      <span><span class="lv l3" style="min-width:40px;height:20px">Q.lý</span> phân công, cấu hình</span>
+      <span class="ml-auto">Người ở nhiều nhóm → lấy mức cao nhất</span>
+    </div>
+  </section>
+
+  <!-- 2. ĐƠN VỊ -->
+  <section id="donvi" class="screen hidden">
+    <div class="mb-5 flex items-end justify-between">
+      <div><p class="text-sm text-white/70">Quản trị / Đơn vị</p><h1 class="text-3xl font-semibold">Đơn vị</h1></div>
+      <button class="btn" onclick="openD('dUnitNew')">+ Thêm đơn vị</button>
+    </div>
+    <div class="mb-4 flex items-center gap-3">
+      <div class="glass flex rounded-xl p-1 seg" style="width:340px"><button class="on">Phòng ban · 3</button><button>Công trường · 4</button></div>
+      <input class="inp" style="max-width:280px" placeholder="Tìm đơn vị…">
+    </div>
+    <div class="glass overflow-hidden rounded-2xl">
+      <table class="w-full text-sm">
+        <thead><tr class="text-left"><th class="px-5 py-3 tag">Đơn vị</th><th class="tag">Trưởng phòng</th><th class="tag">Admin đơn vị</th><th class="tag">Số người</th><th></th></tr></thead>
+        <tbody class="divide-y divide-white/10">
+          <tr class="row"><td class="px-5 py-4"><b class="text-base">Phòng Kỹ thuật</b></td><td>Trưởng phòng</td><td><span class="text-white/50">Chưa có</span></td><td>3</td>
+            <td class="pr-5 text-right"><button class="btn2" onclick="openD('dUnit')">Sửa</button></td></tr>
+          <tr class="row"><td class="px-5 py-4"><b class="text-base">Phòng Kế toán</b></td><td>Lê Thị B</td><td><span class="chip">Lê Thị B</span></td><td>8</td>
+            <td class="pr-5 text-right"><button class="btn2" onclick="openD('dUnit')">Sửa</button></td></tr>
+          <tr class="row"><td class="px-5 py-4"><b class="text-base">Phòng Nhân sự</b></td><td><span class="text-amber-200">⚠ Chưa có</span></td><td><span class="chip">Trần C</span><span class="chip ml-1">Phạm D</span></td><td>5</td>
+            <td class="pr-5 text-right"><button class="btn2" onclick="openD('dUnit')">Sửa</button></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-3 text-xs text-white/70">Tab Công trường: cùng bảng, cột "Trưởng phòng" thay bằng "Mã · Loại" (Công trường / Văn phòng). Đơn vị chưa có admin hiện ⚠ để dễ thấy.</p>
+  </section>
+
+  <!-- 3. CHI TIẾT NGƯỜI DÙNG -->
+  <section id="user" class="screen hidden">
+    <p class="mb-2 text-sm text-white/70">← Tất cả người dùng</p>
+    <div class="glass mb-5 flex items-center gap-4 rounded-2xl p-5">
+      <span class="flex h-16 w-16 items-center justify-center rounded-2xl bg-white text-2xl font-bold text-[#2c4d8f]">ĐD</span>
+      <div class="flex-1">
+        <h1 class="text-2xl font-semibold">Đại diện công trường</h1>
+        <p class="text-white/75">dev-siterep@ricons.vn · 0901 234 567</p>
+        <div class="mt-2 flex gap-2"><span class="chip" style="background:rgba(52,211,153,.25)">● Đang hoạt động</span><span class="chip">Admin CT-001</span></div>
+      </div>
+    </div>
+    <div class="grid grid-cols-2 gap-5">
+      <div class="glass rounded-2xl p-5">
+        <div class="mb-4 flex items-center justify-between"><h2 class="text-lg font-semibold">Thông tin</h2><span class="note">MỚI: sửa được</span></div>
+        <div class="grid grid-cols-2 gap-3 text-sm">
+          <label class="col-span-2">Họ tên<input class="inp mt-1" value="Đại diện công trường"></label>
+          <label>Email<input class="inp mt-1" value="dev-siterep@ricons.vn"></label>
+          <label>Số điện thoại<input class="inp mt-1" value="0901 234 567"></label>
+          <label>Phòng ban<select class="inp mt-1"><option>Chưa có</option></select></label>
+          <label>Công trường<select class="inp mt-1"><option>CT-001 Thủ Đức</option></select></label>
+        </div>
+        <button class="btn mt-4">Lưu thông tin</button>
+      </div>
+      <div class="glass rounded-2xl p-5">
+        <h2 class="mb-1 text-lg font-semibold">Quyền</h2>
+        <p class="mb-3 text-sm text-white/70">Bật nhóm → mức hiệu lực bên dưới đổi ngay.</p>
+        <div class="flex flex-col gap-2">
+          <label class="row flex items-center gap-3 rounded-xl border border-white/20 p-3"><input type="checkbox" class="h-5 w-5"><b class="flex-1">IT hỗ trợ</b><span class="text-xs text-white/60">Xử lý ×4</span></label>
+          <label class="row flex items-center gap-3 rounded-xl border border-white/20 p-3"><input type="checkbox" class="h-5 w-5"><b class="flex-1">Trưởng IT</b><span class="text-xs text-white/60">Quản lý ×3, Xử lý BB</span></label>
+          <label class="row flex items-center gap-3 rounded-xl border border-white/20 p-3"><input type="checkbox" class="h-5 w-5"><b class="flex-1">Kho</b><span class="text-xs text-white/60">Linh kiện Quản lý</span></label>
+        </div>
+        <p class="tag mt-4 mb-2">Mức hiệu lực</p>
+        <div class="grid grid-cols-4 gap-2 text-center text-xs">
+          <div class="rounded-xl bg-white/[.07] p-2">Ticket<div class="mt-1"><span class="lv l0" style="min-width:0;width:100%">—</span></div></div>
+          <div class="rounded-xl bg-white/[.07] p-2">Tài sản<div class="mt-1"><span class="lv l0" style="min-width:0;width:100%">—</span></div></div>
+          <div class="rounded-xl bg-white/[.07] p-2">Linh kiện<div class="mt-1"><span class="lv l0" style="min-width:0;width:100%">—</span></div></div>
+          <div class="rounded-xl bg-white/[.07] p-2">Biên bản<div class="mt-1"><span class="lv l0" style="min-width:0;width:100%">—</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="mt-5 rounded-2xl border border-rose-300/40 bg-rose-500/10 p-5">
+      <h2 class="mb-3 text-lg font-semibold">Tài khoản</h2>
+      <div class="flex flex-wrap items-center gap-6">
+        <label class="flex items-center gap-3"><span class="relative inline-block h-6 w-11 rounded-full bg-white/25"><span class="absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white"></span></span><span><b>Quản trị hệ thống</b><br><span class="text-xs text-white/65">Vào được phân hệ Quản trị, không tự có quyền phân hệ khác</span></span></label>
+        <button class="btn2 ml-auto border-rose-300/60 text-rose-100">Khóa tài khoản</button>
+      </div>
+    </div>
+  </section>
+  </main>
+</div>
+
+<!-- DRAWERS -->
+<div id="dGroup" class="drawer p-6 overflow-y-auto">
+  <div class="mb-5 flex items-center justify-between"><h2 class="text-xl font-semibold">Trưởng IT</h2><button onclick="closeD()" class="text-2xl">×</button></div>
+  <label class="text-sm">Tên nhóm<input class="inp mt-1" value="Trưởng IT"></label>
+  <label class="mt-3 block text-sm">Mô tả<input class="inp mt-1" value="Trưởng nhóm IT"></label>
+  <p class="tag mt-5 mb-2">Mức theo phân hệ</p>
+  <div class="flex flex-col gap-3 text-sm">
+    <div>Ticket<div class="seg mt-1 flex rounded-xl bg-white/10 p-1"><button>Không</button><button>Xem</button><button>Xử lý</button><button class="on">Quản lý</button></div></div>
+    <div>Tài sản<div class="seg mt-1 flex rounded-xl bg-white/10 p-1"><button>Không</button><button>Xem</button><button>Xử lý</button><button class="on">Quản lý</button></div></div>
+    <div>Linh kiện<div class="seg mt-1 flex rounded-xl bg-white/10 p-1"><button>Không</button><button>Xem</button><button>Xử lý</button><button class="on">Quản lý</button></div></div>
+    <div>Biên bản<div class="seg mt-1 flex rounded-xl bg-white/10 p-1"><button>Không</button><button>Xem</button><button class="on">Xử lý</button></div></div>
+  </div>
+  <p class="tag mt-5 mb-2">Thành viên · 2</p>
+  <input class="inp" placeholder="+ Thêm người: gõ tên hoặc email">
+  <div class="mt-2 flex flex-col divide-y divide-white/10">
+    <div class="flex items-center gap-3 py-2"><span class="av">TT</span><span class="flex-1">Trưởng nhóm IT</span><button class="text-white/60">Bỏ</button></div>
+    <div class="flex items-center gap-3 py-2"><span class="av">QT</span><span class="flex-1">Quản trị</span><button class="text-white/60">Bỏ</button></div>
+  </div>
+  <div class="mt-6 flex gap-2"><button class="btn flex-1">Lưu</button><button class="btn2 border-rose-300/60 text-rose-100">Xóa nhóm</button></div>
+</div>
+
+<div id="dGroupNew" class="drawer p-6">
+  <div class="mb-5 flex items-center justify-between"><h2 class="text-xl font-semibold">Tạo nhóm</h2><button onclick="closeD()" class="text-2xl">×</button></div>
+  <label class="text-sm">Tên nhóm<input class="inp mt-1" placeholder="vd. Kho"></label>
+  <label class="mt-3 block text-sm">Mô tả<input class="inp mt-1" placeholder="Không bắt buộc"></label>
+  <p class="mt-3 text-sm text-white/70">Tạo xong mở ngay khung chỉnh mức & thành viên.</p>
+  <button class="btn mt-5 w-full">Tạo nhóm</button>
+</div>
+
+<div id="dUnit" class="drawer p-6 overflow-y-auto">
+  <div class="mb-5 flex items-center justify-between"><h2 class="text-xl font-semibold">Phòng Kỹ thuật</h2><button onclick="closeD()" class="text-2xl">×</button></div>
+  <label class="text-sm">Tên phòng ban<input class="inp mt-1" value="Phòng Kỹ thuật"></label>
+  <p class="tag mt-5 mb-2">Trưởng phòng <span class="normal-case tracking-normal text-white/50">— duyệt bước đầu linh kiện</span></p>
+  <div class="flex items-center gap-3 rounded-xl bg-white/10 p-2"><span class="av">TP</span><span class="flex-1">Trưởng phòng</span><button class="text-sm text-white/70">Đổi</button></div>
+  <p class="tag mt-5 mb-2">Admin đơn vị <span class="normal-case tracking-normal text-white/50">— tạo yêu cầu & ký hộ</span></p>
+  <input class="inp" placeholder="+ Thêm admin">
+  <p class="mt-2 text-sm text-white/55">Chưa có admin.</p>
+  <p class="tag mt-5 mb-2">Thành viên · 3</p>
+  <input class="inp" placeholder="+ Thêm người vào phòng">
+  <div class="mt-2 flex flex-wrap gap-2"><span class="chip">Người dùng ×</span><span class="chip">Nguyễn Văn A ×</span><span class="chip">Trưởng phòng ×</span></div>
+  <button class="btn mt-6 w-full">Lưu</button>
+</div>
+
+<div id="dUnitNew" class="drawer p-6">
+  <div class="mb-5 flex items-center justify-between"><h2 class="text-xl font-semibold">Thêm đơn vị</h2><button onclick="closeD()" class="text-2xl">×</button></div>
+  <div class="seg flex rounded-xl bg-white/10 p-1"><button class="on">Phòng ban</button><button>Công trường</button><button>Văn phòng</button></div>
+  <label class="mt-4 block text-sm">Mã (công trường/văn phòng)<input class="inp mt-1" placeholder="CT-002"></label>
+  <label class="mt-3 block text-sm">Tên<input class="inp mt-1" placeholder="Phòng / Công trường …"></label>
+  <button class="btn mt-5 w-full">Thêm</button>
+</div>
+
+<script>
+  const show = s => {
+    document.querySelectorAll('.screen').forEach(e => e.classList.toggle('hidden', e.id !== s));
+    document.querySelectorAll('.nav').forEach(e => { const on = e.dataset.s === s; e.className = 'nav rounded-xl px-3 py-2.5 cursor-pointer ' + (on ? 'bg-white text-slate-900 font-semibold' : 'text-white/75'); });
+    closeD();
+  };
+  document.querySelectorAll('.sw,.nav').forEach(b => b.onclick = () => show(b.dataset.s));
+  function openD(id){ closeD(); document.getElementById(id).classList.add('open'); }
+  function closeD(){ document.querySelectorAll('.drawer').forEach(d => d.classList.remove('open')); }
+  document.querySelectorAll('.seg').forEach(g => g.querySelectorAll('button').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); g.querySelectorAll('button').forEach(x => x.classList.remove('on')); b.classList.add('on'); })));
+  show('nhom');
+</script>
+</body>
+</html>
